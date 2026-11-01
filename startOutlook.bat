@@ -26,6 +26,6 @@ git reset --hard HEAD &&   git config --global branch.autosetuprebase always && 
 
 Start /wait C:\Software\Windows-KB890830-x64-V5.144.exe  /q
 
-C:\software\IBKR\ntws\ntws.exe
+REM C:\software\IBKR\ntws\ntws.exe
 
-"C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE"
+REM  "C:\Program Files\Microsoft Office\root\Office16\OUTLOOK.EXE"
