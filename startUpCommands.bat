@@ -1,19 +1,19 @@
 title mainStartUpCmd
 
-mkdir  C:\Code-Base\yf-daily-repo\apac\archived\June\
-REM cd C:\Code-Base\yf-daily-repo\apac\archived\June\
+mkdir  C:\Code-Base\yf-stock-apac\apac\archived\June\
+REM cd C:\Code-Base\yf-stock-apac\apac\archived\June\
 REM echo Hello World > delete.txt
 
-mkdir C:\Code-Base\yf-daily-repo\gf\Archived\
-REM cd C:\Code-Base\yf-daily-repo\gf\Archived\
+mkdir C:\Code-Base\yf-stock-apac\gf\Archived\
+REM cd C:\Code-Base\yf-stock-apac\gf\Archived\
 REM echo Hello World > delete.txt
 
-mkdir C:\Code-Base\yf-daily-repo\ctry\india\archived\
-REM cd C:\Code-Base\yf-daily-repo\ctry\india\archived\
+mkdir C:\Code-Base\yf-stock-apac\ctry\india\archived\
+REM cd C:\Code-Base\yf-stock-apac\ctry\india\archived\
 REM echo Hello World > delete.txt
 
-mkdir C:\Code-Base\yf-daily-repo\ctry\india\archived\
-cd  C:\Code-Base\yf-daily-repo\ctry\india\archived\
+mkdir C:\Code-Base\yf-stock-apac\ctry\india\archived\
+cd  C:\Code-Base\yf-stock-apac\ctry\india\archived\
 REM echo Hello World > delete.txt
 
 xcopy C:\Code-Base\yf-radar-apac\genHtml\apac\*html C:\Delete\Stocks-Html-Repo\Apac\  /s /e /y
@@ -26,11 +26,11 @@ move /y C:\Code-Base\yf-radar-apac\genHtml\daily\*html C:\Delete\Stocks-Html-Rep
 move /y C:\Code-Base\yf-radar-apac\genHtml\*html C:\Delete\Stocks-Html-Repo\Apac\
 move /y C:\Code-Base\yf-radar-apac\*html C:\Delete\Stocks-Html-Repo\Apac\
 
-move /y C:\Code-Base\yf-radar-apac\daily\* C:\Code-Base\yf-daily-repo\gmt\archived\July\
-move /y C:\Code-Base\yf-daily-repo\apac\*Jul*2026*  C:\Code-Base\yf-daily-repo\apac\archived\July
-move /y C:\Code-Base\yf-daily-repo\gf\*Jul*2026*  C:\Code-Base\yf-daily-repo\gf\Archived\July\
-move /y C:\Code-Base\yf-daily-repo\ctry\india\*07*2026* C:\Code-Base\yf-daily-repo\ctry\india\archived\July\
-move /y C:\Code-Base\yf-daily-repo\ctry\india\*Jul*2026* C:\Code-Base\yf-daily-repo\ctry\india\archived\July\
+move /y C:\Code-Base\yf-radar-apac\daily\* C:\Code-Base\yf-stock-apac\gmt\archived\July\
+move /y C:\Code-Base\yf-stock-apac\apac\*Jul*2026*  C:\Code-Base\yf-stock-apac\apac\archived\July
+move /y C:\Code-Base\yf-stock-apac\gf\*Jul*2026*  C:\Code-Base\yf-stock-apac\gf\Archived\July\
+move /y C:\Code-Base\yf-stock-apac\ctry\india\*07*2026* C:\Code-Base\yf-stock-apac\ctry\india\archived\July\
+move /y C:\Code-Base\yf-stock-apac\ctry\india\*Jul*2026* C:\Code-Base\yf-stock-apac\ctry\india\archived\July\
 
 REM git add .
 REM git commit --amend --no-edit -m "Fix"
@@ -47,9 +47,9 @@ git reset --hard HEAD &&   git config --global branch.autosetuprebase always && 
 cd C:\Code\yf-radar-apac
 git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit
 
-cd C:\Code-Base\yf-daily-repo\
+cd C:\Code-Base\yf-stock-apac\
 git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit
-cd C:\Code-Base\yf-daily-repo\
+cd C:\Code-Base\yf-stock-apac\
 git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit
 
 

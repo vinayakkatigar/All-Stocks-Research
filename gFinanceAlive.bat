@@ -25,8 +25,8 @@ xcopy C:\Code-Base\All-Stocks-Research\tokens C:\Vin\Code-Base\gf-radar\tokens /
 xcopy C:\Code\All-Stocks-Research\tokens C:\Vin\Code-Base\gf-radar\tokens /s /e /h  /F /R /Y /I
 xcopy C:\Vin\Code-Base\All-Stocks-Research\tokens C:\Vin\Code-Base\gf-radar\tokens /s /e /h  /F /R /Y /I
 xcopy C:\Vin\Code\All-Stocks-Research\tokens C:\Vin\Code-Base\gf-radar\tokens /s /e /h  /F /R /Y /I
-xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERTS* C:\Code-Base\yf-daily-repo\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*PNL* C:\Code-Base\yf-daily-repo\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERTS* C:\Code-Base\yf-daily-repo\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*PNL* C:\Code-Base\yf-daily-repo\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY-ALERT* C:\Code-Base\yf-daily-repo\apac /s /e /y  && xcopy C:\Code-Base\yf-radar-apac\genHtml\gmt C:\Code-Base\yf-daily-repo\ctry\gmt /s /e /y    && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERT* C:\Code-Base\yf-daily-repo\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*YEAR*LOW* C:\Code-Base\yf-daily-repo\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*yf*daily* C:\Code-Base\yf-daily-repo\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*RADAR*DAILY*BUY*ALERT* C:\Code-Base\yf-daily-repo\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALL* C:\Code-Base\yf-daily-repo\apac /s /e /y
-cd C:\Code-Base\yf-daily-repo
+xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERTS* C:\Code-Base\yf-stock-apac\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*PNL* C:\Code-Base\yf-stock-apac\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERTS* C:\Code-Base\yf-stock-apac\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*PNL* C:\Code-Base\yf-stock-apac\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY-ALERT* C:\Code-Base\yf-stock-apac\apac /s /e /y  && xcopy C:\Code-Base\yf-radar-apac\genHtml\gmt C:\Code-Base\yf-stock-apac\ctry\gmt /s /e /y    && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERT* C:\Code-Base\yf-stock-apac\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*YEAR*LOW* C:\Code-Base\yf-stock-apac\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*yf*daily* C:\Code-Base\yf-stock-apac\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*RADAR*DAILY*BUY*ALERT* C:\Code-Base\yf-stock-apac\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALL* C:\Code-Base\yf-stock-apac\apac /s /e /y
+cd C:\Code-Base\yf-stock-apac
 REM git add .
 REM git commit -am "10032026 Fix"
 REM git push -f
@@ -48,7 +48,7 @@ start chrome https://docs.google.com/spreadsheets/d/1DTBXi_iUkaSUK7u0YF0ETeK2wJR
 start chrome https://docs.google.com/spreadsheets/d/10iBogki4CClWmeoTKcena1hQ1ogh7n9_MD4rTg1CH9c/edit?gid=0#gid=0
 start chrome https://docs.google.com/spreadsheets/d/1ki_vTyELjBXvtfrJphpdkHmeqx-FCSQKrwYPwDXVvEE/edit?gid=0#gid=0
 start chrome https://docs.google.com/spreadsheets/d/1nL6tdOfqITQzcRzdRFCIpHn2ddpQ23iCl14nWxbmWiU/edit?gid=0#gid=0
-start chrome https://github.com/vinayakkatigar/yf-daily-repo
+start chrome https://github.com/vinayakkatigar/yf-stock-apac
 
 timeout /t 45 /nobreak > NUL
 
@@ -56,7 +56,7 @@ start chrome --new-window https://docs.google.com/spreadsheets/d/14uokCiL9lYv4eR
 timeout /t 30 /nobreak > NUL
 REM powershell.exe  C:\Code-Base\enterKeyPress.ps1
 timeout /t 10 /nobreak > NUL
-start chrome https://docs.google.com/spreadsheets/d/1FD1CJ6rJhmTfIgAzK8pE-_JPfdUn9PpI0Y3fIUEDj6c/edit#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1n29f0K-GSclaF8asxBLZEdw-3_QwAP6B3l7noi6qAdE/edit#gid=0 && start chrome https://docs.google.com/spreadsheets/d/119vPfJwhY584ooSbf_3viOYYEPaTNLLW0UW60cSog8w/edit#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1ki_vTyELjBXvtfrJphpdkHmeqx-FCSQKrwYPwDXVvEE/edit#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1l534qt4O3WPSRWyH0OnNaq9ymMRmL_An2jKQJ5C7geI/edit#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1YmPCf9lhipyT_qlHqlPhLSpCOjb3-N18pu4DQ5sSjbE/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1OgGsh9AZVdG8_yCPNxj-1KFU4-TOvlRD7clf9wBJgnI/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/10iBogki4CClWmeoTKcena1hQ1ogh7n9_MD4rTg1CH9c/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1bIiIGxv_IiSjZwRivsEKR_pb73wYp-CoF6npdb-AY2Y/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1tvpQUskzu9YHAANu8v9D_RyGqtsok7SZ3XVZ3GM_vj8/edit?gid=0#gid=0&& start chrome https://docs.google.com/spreadsheets/d/1YmPCf9lhipyT_qlHqlPhLSpCOjb3-N18pu4DQ5sSjbE/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1YmPCf9lhipyT_qlHqlPhLSpCOjb3-N18pu4DQ5sSjbE/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1OgGsh9AZVdG8_yCPNxj-1KFU4-TOvlRD7clf9wBJgnI/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/10iBogki4CClWmeoTKcena1hQ1ogh7n9_MD4rTg1CH9c/edit?gid=0#gid=0 && start chrome https://github.com/vinayakkatigar/yf-daily-repo
+start chrome https://docs.google.com/spreadsheets/d/1FD1CJ6rJhmTfIgAzK8pE-_JPfdUn9PpI0Y3fIUEDj6c/edit#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1n29f0K-GSclaF8asxBLZEdw-3_QwAP6B3l7noi6qAdE/edit#gid=0 && start chrome https://docs.google.com/spreadsheets/d/119vPfJwhY584ooSbf_3viOYYEPaTNLLW0UW60cSog8w/edit#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1ki_vTyELjBXvtfrJphpdkHmeqx-FCSQKrwYPwDXVvEE/edit#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1l534qt4O3WPSRWyH0OnNaq9ymMRmL_An2jKQJ5C7geI/edit#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1YmPCf9lhipyT_qlHqlPhLSpCOjb3-N18pu4DQ5sSjbE/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1OgGsh9AZVdG8_yCPNxj-1KFU4-TOvlRD7clf9wBJgnI/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/10iBogki4CClWmeoTKcena1hQ1ogh7n9_MD4rTg1CH9c/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1bIiIGxv_IiSjZwRivsEKR_pb73wYp-CoF6npdb-AY2Y/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1tvpQUskzu9YHAANu8v9D_RyGqtsok7SZ3XVZ3GM_vj8/edit?gid=0#gid=0&& start chrome https://docs.google.com/spreadsheets/d/1YmPCf9lhipyT_qlHqlPhLSpCOjb3-N18pu4DQ5sSjbE/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1YmPCf9lhipyT_qlHqlPhLSpCOjb3-N18pu4DQ5sSjbE/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/1OgGsh9AZVdG8_yCPNxj-1KFU4-TOvlRD7clf9wBJgnI/edit?gid=0#gid=0 && start chrome https://docs.google.com/spreadsheets/d/10iBogki4CClWmeoTKcena1hQ1ogh7n9_MD4rTg1CH9c/edit?gid=0#gid=0 && start chrome https://github.com/vinayakkatigar/yf-stock-apac
 
 timeout /t 45 /nobreak > NUL
 REM powershell.exe  C:\Code-Base\enterKeyPress.ps1
@@ -86,8 +86,8 @@ timeout /t 15 /nobreak > NUL
 timeout /t 1200 /nobreak > NUL
 TASKKILL /IM chrome.exe /F
 TASKKILL /IM chrome.exe /F
-xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERTS* C:\Code-Base\yf-daily-repo\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*PNL* C:\Code-Base\yf-daily-repo\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERTS* C:\Code-Base\yf-daily-repo\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*PNL* C:\Code-Base\yf-daily-repo\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY-ALERT* C:\Code-Base\yf-daily-repo\apac /s /e /y  && xcopy C:\Code-Base\yf-radar-apac\genHtml\gmt C:\Code-Base\yf-daily-repo\ctry\gmt /s /e /y    && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERT* C:\Code-Base\yf-daily-repo\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*YEAR*LOW* C:\Code-Base\yf-daily-repo\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*yf*daily* C:\Code-Base\yf-daily-repo\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*RADAR*DAILY*BUY*ALERT* C:\Code-Base\yf-daily-repo\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALL* C:\Code-Base\yf-daily-repo\apac /s /e /y
-cd C:\Code-Base\yf-daily-repo
+xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERTS* C:\Code-Base\yf-stock-apac\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*PNL* C:\Code-Base\yf-stock-apac\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERTS* C:\Code-Base\yf-stock-apac\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*PNL* C:\Code-Base\yf-stock-apac\apac /s /e /y && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY-ALERT* C:\Code-Base\yf-stock-apac\apac /s /e /y  && xcopy C:\Code-Base\yf-radar-apac\genHtml\gmt C:\Code-Base\yf-stock-apac\ctry\gmt /s /e /y    && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALERT* C:\Code-Base\yf-stock-apac\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*YEAR*LOW* C:\Code-Base\yf-stock-apac\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*yf*daily* C:\Code-Base\yf-stock-apac\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*RADAR*DAILY*BUY*ALERT* C:\Code-Base\yf-stock-apac\apac /s /e /y   && xcopy C:\Code-Base\yf-radar-apac\genHtml\*DAILY*ALL* C:\Code-Base\yf-stock-apac\apac /s /e /y
+cd C:\Code-Base\yf-stock-apac
 REM git add .
 REM git commit -am "10032026 Fix"
 REM git push -f
@@ -103,12 +103,12 @@ cd C:\Code\All-Stocks-Research
 git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit
 timeout /t 10 /nobreak > NUL
 
-xcopy C:\Code-Base\All-Stocks-Research\genHtml\  C:\Code-Base\yf-daily-repo\ctry\india /s /e /y  && cd C:\Code-Base\yf-daily-repo
+xcopy C:\Code-Base\All-Stocks-Research\genHtml\  C:\Code-Base\yf-stock-apac\ctry\india /s /e /y  && cd C:\Code-Base\yf-stock-apac
 REM git add .  &&  git commit -am "16012026 Fix" && git push -f  &&  git commit -am "16012026 Fix" && git push -f
 timeout /t 10 /nobreak > NUL
-xcopy C:\Code-Base\All-Stocks-Research\genHtml\  C:\Code-Base\yf-daily-repo\ctry\india /s /e /y  && cd C:\Code-Base\yf-daily-repo  && git add .  &&  git commit -am "16012026 Fix"
+xcopy C:\Code-Base\All-Stocks-Research\genHtml\  C:\Code-Base\yf-stock-apac\ctry\india /s /e /y  && cd C:\Code-Base\yf-stock-apac  && git add .  &&  git commit -am "16012026 Fix"
 REM git push -f  &&  git commit -am "16012026 Fix" && git push -f
-cd C:\Code-Base\yf-daily-repo
+cd C:\Code-Base\yf-stock-apac
 REM git add .
 REM git commit -am "10032026 Fix"
 REM git push -f
