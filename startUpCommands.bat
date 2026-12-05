@@ -46,6 +46,7 @@ cd C:\Code-Base\yf-stock-apac\
 git checkout main
 git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit && git rebase --continue  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit && git rebase --continue  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit && git rebase --continue  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit && git rebase --continue
 cd C:\Code-Base\yf-stock-apac\
+git checkout main
 git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit && git rebase --continue  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit && git rebase --continue  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit && git rebase --continue  && git reset --hard HEAD &&   git config --global branch.autosetuprebase always && git pull origin main --no-edit && git rebase --continue
 
 
